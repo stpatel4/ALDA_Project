@@ -1,0 +1,15 @@
+python>=3.9
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+datasets          # huggingface datasets
+transformers
+torch             # or torch[cuda] where appropriate
+tqdm
+scipy
+streamlit
+scikit-multilearn
+joblib
+yellowbrick       # optional, for visualizations
